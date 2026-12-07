@@ -1,0 +1,18 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[[redirects]]
+  from = "/crm/*"
+  to = "/crm/_/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/products/*/edit"
+  to = "/products/_/edit/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/s/*"
+  to = "/s/_/index.html"
+  status = 200

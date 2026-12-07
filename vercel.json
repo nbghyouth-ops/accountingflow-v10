@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "out",
+  "rewrites": [
+    { "source": "/crm/:id", "destination": "/crm/_/index.html" },
+    { "source": "/products/:id/edit", "destination": "/products/_/edit/index.html" },
+    { "source": "/s/:slug", "destination": "/s/_/index.html" }
+  ]
+}
